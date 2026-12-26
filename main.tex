@@ -1,0 +1,61 @@
+\documentclass[UTF8, zihao=5, twoside, titlepage]{ctexbook}
+
+% ---------- 页面与宏包 ----------
+\usepackage[a5paper, margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath, amssymb}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- 章节标题格式 ----------
+\ctexset{
+	chapter/format     = \centering\large\bfseries,
+	chapter/beforeskip = 1em,
+	chapter/afterskip  = 5em,
+	chapter/fixskip    = true,
+}
+
+\setlength{\parskip}{2em}
+
+\ctexset{
+	chapter/numbering = false,
+}
+
+\title{侵蚀}
+\author{雪如歌}
+\date{\today}
+
+\begin{document}
+	
+	% ==================== 前置部分 ====================
+	\frontmatter
+	
+	% ---------- 封面 ----------
+	\begin{titlepage}
+		\centering
+		\vspace*{2cm}
+		{\zihao{0} 侵蚀\par}
+		\vspace{3cm}
+		{\Large 雪如歌\;\; 著\par}
+		
+	\end{titlepage}
+	
+	
+	
+	% ---------- 目录 ----------
+	\tableofcontents
+	
+	
+
+	
+	% ==================== 正文 ====================
+	\mainmatter
+	
+	\include{chapters/1/1}
+	
+
+
+	
+	
+\end{document}
